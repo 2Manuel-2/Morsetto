@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morsetto | Contactos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<header class="navbar">
+  <a href="index.html" class="brand">
+    <img src="imagenes/logo.png" alt="Logo Morsetto">
+    <span>MORSETTO</span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a class="nav-btn" href="index.html">Inicio</a>
+    <a class="nav-btn activo" href="contactos.html">Contactos</a>
+    <a class="nav-btn" href="menu.html">Menú</a>
+  </nav>
+  <button class="hamburger" onclick="toggleNav()">☰</button>
+  <button class="cart-top" onclick="toggleCart()">Carrito <span id="cartCount">0</span></button>
+</header>
+
+<main class="contact-page">
+  <section class="contact-hero">
+    <span class="section-label">MORSETTO</span>
+    <h1>¡Queremos verte!</h1>
+    <p>Visítanos, síguenos y disfruta de tu próximo antojo.</p>
+  </section>
+
+  <section class="contact-grid">
+    <div class="contact-card address">
+      <div class="contact-icon">Ubicación</div>
+      <h2>Encuéntranos</h2>
+      <p>Primera sucursal</p>
+      <strong>Centro Comercial Boulevard Espíritu Santo</strong>
+      <p>Kilómetro 20 de la Carretera de Oro,<br>Soyapango, San Salvador, El Salvador.</p>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-icon">Contacto</div>
+      <h2>Contáctanos</h2>
+      <p>Escríbenos para conocer promociones, horarios y novedades.</p>
+      <a class="contact-link" href="https://wa.me/" target="_blank">WhatsApp</a>
+      <a class="contact-link" href="mailto:morsettosv@gmail.com">Correo electrónico</a>
+    </div>
+
+    <div class="contact-card">
+      <div class="contact-icon">Redes</div>
+      <h2>Síguenos</h2>
+      <p>Encuentra a Morsetto en redes sociales.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/morsettosv/" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit-banner">
+    <img src="imagenes/logo.png" alt="Morsetto">
+    <div><h2>¡Si das una probada te quedas sin nada!</h2><p>Nos vemos en Morsetto</p></div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand"><img src="imagenes/logo.png" alt="Morsetto"><b>MORSETTO</b></div>
+  <p>© 2026 Morsetto El Salvador. Todos los Derechos Reservados.</p>
+</footer>
+
+<div id="cartDrawer" class="cart-drawer">
+  <div class="cart-head"><h2>Tu carrito</h2><button onclick="toggleCart()">×</button></div>
+  <div id="cartItems" class="cart-items"><p class="empty">Tu carrito está vacío.</p></div>
+  <div class="cart-total">Total: <strong id="cartTotal">$0.00</strong></div>
+</div>
+<div id="toast" class="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
